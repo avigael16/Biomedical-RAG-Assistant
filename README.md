@@ -128,16 +128,8 @@ streamlit run streamlit_app.py
 
 ## Current work
 
-I am currently extending the project to support medical images in addition to text documents.
-
-The next steps are:
-
-- medical image upload and preprocessing
-- support for common medical imaging formats
-- integration of image analysis into the chat
-- improved retrieval and source attribution
-- better handling of newly uploaded documents
-- evaluation of retrieval quality
+I am actually interessted to developpe an agent that will transform my actual  RAG  AI Assistant in a biomedical research assistant able to take autonomous decisions.
+Final target of this project is to reproduce some work scientist step under human superviser
 
 ## Disclaimer
 
