@@ -1,6 +1,5 @@
 # 🧬 Biomedical RAG AI Assistant
 
-
 A biomedical question-answering application built with Python, FAISS and a local LLM.
 
 The goal of this project is to explore how Retrieval-Augmented Generation (RAG) can be used to interact with biomedical documents. Users can upload PDF files and ask questions about their content through a Streamlit chat interface.

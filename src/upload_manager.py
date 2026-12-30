@@ -28,7 +28,7 @@ def save_uploaded_pdf(uploaded_pdf):
 
 def saved_uploaded_image(uploaded_image):
 
-    return saved_uploaded_image(
+    return save_uploaded_file(
         uploaded_image,
         IMAGE_UPLOAD_FOLDER
     )

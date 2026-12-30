@@ -19,3 +19,18 @@ def load_images(folder_path):
             "filename":image_file.name})
 
     return images
+
+def load_single_image(image_path):
+
+    image_path=Path(image_path)
+
+    with Image.open(image_path) as img:
+        image =img.convert("RGB").copy()
+    return {
+         "path": str(image_path),
+        "image": image,
+        "filename": image_path.name
+    }
+
+
+

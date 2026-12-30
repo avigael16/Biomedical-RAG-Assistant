@@ -17,6 +17,10 @@ EMBEDDING_MODEL= "sentence-transformer/all-MiniLM-L6-v2"
 
 LLM_MODEL="llama3.1:8b"
 
+#IMAGE 
+
+VISION_MODEL = "llava:7b"
+
 
 #  Retrieval
 

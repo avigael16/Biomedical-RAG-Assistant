@@ -29,3 +29,5 @@ venv/
 # Local RAG data
 storage/
 uploads/
+evaluation/evaluation_candidates.json
+evaluation/results

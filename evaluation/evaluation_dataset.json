@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Which protein pairs with the N-terminal RING domain of BRCA1 to form a stable heterodimer?",
+    "expected_source": "fcell-10-813457.pdf",
+    "expected_page": 1
+  },
+  {
+    "question": "What does the BRCA1/RAP80/Abraxas complex prevent at DNA double-strand breaks?",
+    "expected_source": "fcell-10-813457.pdf",
+    "expected_page": 2
+  },
+  {
+    "question": "Which two aspects of psychosocial well-being can be negatively affected after risk-reducing mastectomy?",
+    "expected_source": "fcell-10-813457.pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "Which four molecular mechanisms of resistance to PARP inhibitors are listed in the review of BRCA1 treatment strategies?",
+    "expected_source": "fcell-10-813457.pdf",
+    "expected_page": 6
+  },
+  {
+    "question": "Which checkpoint antibodies were combined with cisplatin in the comparison with cisplatin alone?",
+    "expected_source": "fcell-10-813457.pdf",
+    "expected_page": 7
+  },
+  {
+    "question": "What Ki-67 proliferation index was reported for the Hungarian patient's first breast tumor?",
+    "expected_source": "ijms-24-15334.pdf",
+    "expected_page": 1
+  },
+  {
+    "question": "In which exons were the two pathogenic variants found in the Hungarian patient with double heterozygosity?",
+    "expected_source": "ijms-24-15334.pdf",
+    "expected_page": 2
+  },
+  {
+    "question": "What preventive surgery did the double heterozygous patient choose at age 45?",
+    "expected_source": "ijms-24-15334.pdf",
+    "expected_page": 2
+  },
+  {
+    "question": "Besides carrier frequency, what factors influence how often double heterozygosity is detected in a population?",
+    "expected_source": "ijms-24-15334.pdf",
+    "expected_page": 3
+  },
+  {
+    "question": "Why could the authors only speculate about the paternal origin of the Hungarian patient's BRCA2 variant?",
+    "expected_source": "ijms-24-15334.pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "What cumulative breast cancer risks by age 80 did Sedic and Kuperwasser report for BRCA1 carriers and non-carriers?",
+    "expected_source": "kccy-15-05-1141841.pdf",
+    "expected_page": 1
+  },
+  {
+    "question": "Which other hormone-sensitive tissues challenge the estrogen hypothesis for BRCA1-associated cancer tissue specificity?",
+    "expected_source": "kccy-15-05-1141841.pdf",
+    "expected_page": 2
+  },
+  {
+    "question": "Which normal BRCA1 functions could be disrupted by C-terminally truncated proteins according to Fan and colleagues?",
+    "expected_source": "kccy-15-05-1141841.pdf",
+    "expected_page": 3
+  },
+  {
+    "question": "Which NAD-dependent enzyme was linked to telomere stability in human mammary epithelial cells in the haploinsufficiency review?",
+    "expected_source": "kccy-15-05-1141841.pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "How did reducing BRCA1 expression affect the abundance and self-renewal of mammary stem or progenitor cells in vitro?",
+    "expected_source": "kccy-15-05-1141841.pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "In the imaging regression case, how long had the patient been taking hormone replacement therapy before the December 2001 screening?",
+    "expected_source": "main.pdf",
+    "expected_page": 1
+  },
+  {
+    "question": "What slice thickness and post-contrast delay were used for the four MRI frames in Figure 2 of the regression case?",
+    "expected_source": "main.pdf",
+    "expected_page": 2
+  },
+  {
+    "question": "Why was the breast MRI repeated six weeks later, and how had the mass changed in size and enhancement?",
+    "expected_source": "main.pdf",
+    "expected_page": 3
+  },
+  {
+    "question": "What happened to the left breast mass on the one-year mammographic views shown in Figure 5?",
+    "expected_source": "main.pdf",
+    "expected_page": 5
+  },
+  {
+    "question": "In the breast cancer regression case, how many lymph nodes were removed and what was the sentinel node biopsy result?",
+    "expected_source": "main.pdf",
+    "expected_page": 7
+  }
+]
